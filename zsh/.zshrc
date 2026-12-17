@@ -91,6 +91,7 @@ if [ -d "$HOME/.cargo/bin" ]; then
 fi
 
 export PATH="$HOME/.local/share/nvim/site:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
 
 # aliases
 alias gst="git status"
