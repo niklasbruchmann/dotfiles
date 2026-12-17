@@ -7,7 +7,13 @@ auto_switch = false
 [ui.toast]
 delivery = "herdr"
 
+[keys]
+new_tab = "prefix+n"
+previous_tab = "prefix+left"
+next_tab = "prefix+right"
+
 [[keys.command]]
 key = "cmd+r"
 type = "plugin_action"
 command = "persiyanov.reviewr.toggle"
+
